@@ -6,12 +6,12 @@ const path = require('path');
 const app = express();
 const port = process.env.PORT || 8080;
 const storage = new Storage();
-const bucketName = 'tu-nombre-de-bucket'; // ⚠️ reemplázalo
+const bucketName = 'datavisionuploads'; 
 
 const upload = multer({ storage: multer.memoryStorage() });
 
 app.get('/', (req, res) => {
-  res.send('App Node.js desplegada en Cloud Run 🚀');
+  res.send('App Node.js desplegada en Cloud Run ');
 });
 
 app.post('/upload', upload.single('file'), async (req, res) => {
